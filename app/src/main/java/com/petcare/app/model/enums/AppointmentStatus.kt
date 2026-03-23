@@ -1,0 +1,10 @@
+package com.petcare.app.model.enums
+
+enum class AppointmentStatus {
+    SCHEDULED,
+    CONFIRMED,
+    IN_PROGRESS,
+    COMPLETED,
+    CANCELLED,
+    NO_SHOW
+}

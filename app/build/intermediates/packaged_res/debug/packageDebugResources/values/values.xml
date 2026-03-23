@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PetCare</string>
+    <string name="nav_appointments">Citas</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_owners">Dueños</string>
+    <string name="nav_pets">Mascotas</string>
+    <style name="Theme.PetCare" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
